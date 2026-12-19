@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F7F4"/>
+  <rect x="40" y="36" width="720" height="378" rx="16" fill="#FFFFFF" stroke="#DCE5DC" stroke-width="2"/>
+  <!-- Small intestine background curve -->
+  <path d="M120 225 C175 155, 270 155, 340 225 C410 295, 505 295, 580 225 C625 182, 665 182, 695 210" stroke="#E8CFC4" stroke-width="68" stroke-linecap="round"/>
+  <path d="M120 225 C175 155, 270 155, 340 225 C410 295, 505 295, 580 225 C625 182, 665 182, 695 210" stroke="#F7ECE7" stroke-width="52" stroke-linecap="round"/>
+  <!-- Wireless Endoscopic Capsule -->
+  <g transform="translate(330, 185) rotate(-14)">
+    <rect x="0" y="0" width="136" height="58" rx="29" fill="#FFFFFF" stroke="#287B18" stroke-width="3"/>
+    <path d="M68 0 H107 C123 0 136 13 136 29 C136 45 123 58 107 58 H68 V0 Z" fill="#287B18"/>
+    <!-- Optical dome & lens -->
+    <circle cx="28" cy="29" r="16" fill="#EAF4E7" stroke="#287B18" stroke-width="2"/>
+    <circle cx="28" cy="29" r="7" fill="#17520D"/>
+    <circle cx="25" cy="26" r="2.5" fill="#FFFFFF"/>
+    <!-- LEDs -->
+    <circle cx="48" cy="18" r="3" fill="#48A836"/>
+    <circle cx="48" cy="40" r="3" fill="#48A836"/>
+    <!-- Wireless transmission arcs -->
+    <path d="M150 14 C162 22, 162 36, 150 44" stroke="#287B18" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    <path d="M162 8 C178 20, 178 38, 162 50" stroke="#287B18" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+  </g>
+</svg>

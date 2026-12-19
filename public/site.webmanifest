@@ -1,0 +1,21 @@
+{
+  "name": "Centre Médical de l'Estuaire",
+  "short_name": "CME Douala",
+  "description": "Établissement médical spécialisé en hépato-gastro-entérologie et endoscopie digestive à Akwa, Douala.",
+  "start_url": "/fr",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#287B18",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

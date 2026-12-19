@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Centre Médical de l'Estuaire
 
-## Getting Started
+## Présentation
 
-First, run the development server:
+**Centre Médical de l'Estuaire** (*Centre Hospitalier de l'Estuaire*) — Site web institutionnel de l'établissement médical spécialisé en hépato-gastro-entérologie et endoscopie digestive, situé au 689 Rue Joffre, Akwa, Douala, Cameroun.
+
+## Description
+
+Site vitrine médical bilingue **Français / Anglais** avec gestion native du **mode clair et du mode sombre**, prise de rendez-vous orientée vers WhatsApp, présentation des spécialités, pathologies et examens pratiqués, ainsi que la présentation du fondateur et directeur, le Dr Hubert Leundji.
+
+## Technologies
+
+- **Next.js** (App Router, génération statique SSG)
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **Lucide React**
+- **Framer Motion**
+- **ESLint & Prettier**
+
+## Installation
+
+```bash
+git clone https://github.com/motaze133-sketch/Centre-M-dical-De-L-Estuaire-.git
+
+cd Centre-M-dical-De-L-Estuaire-
+
+npm install
+```
+
+## Démarrage
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrir [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Variables d'environnement
 
-To learn more about Next.js, take a look at the following resources:
+Le site fonctionne sans variable obligatoire en local. Pour le déploiement en production (SEO, URLs canoniques, `hreflang` et `sitemap.xml`), vous pouvez configurer :
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `NEXT_PUBLIC_SITE_URL` : URL publique du site en production (par défaut `https://www.centremedicaldelestuaire.com`).

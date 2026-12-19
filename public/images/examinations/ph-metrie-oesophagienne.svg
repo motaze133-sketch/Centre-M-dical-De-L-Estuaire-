@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F7F4"/>
+  <rect x="40" y="36" width="720" height="378" rx="16" fill="#FFFFFF" stroke="#DCE5DC" stroke-width="2"/>
+  <!-- Portable 24h pH Recorder Device -->
+  <rect x="135" y="95" width="190" height="260" rx="20" fill="#F8FAF8" stroke="#287B18" stroke-width="3"/>
+  <rect x="160" y="125" width="140" height="90" rx="10" fill="#111D18"/>
+  <!-- Waveform on recorder screen -->
+  <polyline points="172,185 192,185 204,152 218,192 234,172 250,185 288,185" stroke="#48A836" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="192" cy="255" r="14" fill="#EAF4E7" stroke="#287B18" stroke-width="2"/>
+  <circle cx="230" cy="255" r="14" fill="#EAF4E7" stroke="#287B18" stroke-width="2"/>
+  <circle cx="268" cy="255" r="14" fill="#287B18"/>
+  <rect x="170" y="295" width="120" height="10" rx="5" fill="#DCE5DC"/>
+  <!-- Thin sensor catheter -->
+  <path d="M230 95 C230 60, 420 55, 470 110 C505 148, 505 220, 505 275" stroke="#287B18" stroke-width="4" stroke-linecap="round"/>
+  <!-- Esophagus & Stomach schematic -->
+  <path d="M482 115 L482 245 C445 255, 430 295, 448 332 C466 365, 535 370, 562 342 C586 318, 574 275, 530 250 L530 115" fill="#F2D7D3" stroke="#B66B62" stroke-width="2.5"/>
+  <!-- Sensor tip inside lower esophagus -->
+  <rect x="498" y="230" width="14" height="24" rx="4" fill="#287B18"/>
+  <circle cx="505" cy="242" r="18" stroke="#287B18" stroke-width="1.5" stroke-dasharray="4 4"/>
+</svg>

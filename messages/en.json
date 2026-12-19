@@ -1,0 +1,302 @@
+{
+  "brand": {
+    "name": "Estuaire Medical Center",
+    "legalName": "Centre Hospitalier de l'Estuaire",
+    "tagline": "Hepato-gastroenterology & Digestive Endoscopy",
+    "location": "Akwa, Douala, Cameroon"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "specialties": "Specialties",
+    "examinations": "Examinations",
+    "founder": "Our Founder",
+    "advice": "Health Advice",
+    "contact": "Contact",
+    "appointment": "Book Appointment",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "skipToContent": "Skip to main content"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light mode",
+    "dark": "Dark mode",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "language": {
+    "label": "Language",
+    "fr": "FR",
+    "en": "EN",
+    "switchToFr": "Passer en français",
+    "switchToEn": "Switch to English"
+  },
+  "whatsapp": {
+    "ctaHeader": "Appointment",
+    "ctaPrimary": "Book an appointment",
+    "ctaContact": "Contact us on WhatsApp",
+    "ctaExam": "Schedule this exam on WhatsApp",
+    "floatingLabel": "Book an appointment on WhatsApp",
+    "note": "Appointments are scheduled exclusively via WhatsApp for prompt assistance."
+  },
+  "home": {
+    "hero": {
+      "badge": "10 years of experience",
+      "title": "Your digestive health deserves specialized care.",
+      "subtitle": "The Estuaire Medical Center supports you in the prevention, investigation and management of digestive and liver conditions.",
+      "primaryCta": "Book an appointment",
+      "secondaryCta": "Explore our specialties",
+      "trustAddress": "689 Rue Joffre, Akwa, Douala",
+      "trustHours": "Mon–Fri 08:00–17:00 · Sat 08:00–12:30"
+    },
+    "overview": {
+      "eyebrow": "Overview",
+      "title": "Estuaire Medical Center",
+      "description": "Located in the heart of Akwa in Douala, the Estuaire Medical Center brings ten years of dedicated experience to the prevention, diagnosis and ongoing care of digestive and liver conditions.",
+      "pillars": [
+        {
+          "title": "10 years of existence",
+          "description": "A decade of continuous medical commitment serving patients in Douala and Cameroon."
+        },
+        {
+          "title": "Digestive specialization",
+          "description": "Dedicated clinical focus on hepato-gastroenterology and digestive endoscopy."
+        },
+        {
+          "title": "Medical guidance",
+          "description": "Attentive listening, clear explanations and personalized follow-up at every step."
+        },
+        {
+          "title": "Technical investigations",
+          "description": "Targeted diagnostic and therapeutic procedures including endoscopy, ultrasound and FibroScan."
+        }
+      ]
+    },
+    "specialties": {
+      "eyebrow": "Areas of expertise",
+      "title": "Medical Specialties",
+      "subtitle": "Comprehensive care for the digestive tract, liver, biliary tract and pancreas.",
+      "learnMore": "Learn more",
+      "viewAll": "View all specialties and conditions"
+    },
+    "examinations": {
+      "eyebrow": "Diagnostic platform",
+      "title": "Specialized Examinations",
+      "subtitle": "Diagnostic and functional investigations performed with clinical rigor and clarity.",
+      "viewAll": "Explore all 13 examinations",
+      "learnMore": "Exam details"
+    },
+    "founder": {
+      "eyebrow": "Medical leadership",
+      "title": "Medical expertise dedicated to your digestive health.",
+      "bio": "Founder and Director of the Estuaire Medical Center, Dr Hubert Leundji practices in hepato-gastroenterology. He is committed to providing every patient with a rigorous diagnostic approach, clear information and respectful medical care.",
+      "cta": "Learn more about our founder",
+      "imageAlt": "Portrait of Dr Hubert Leundji, Founder and Director of the Estuaire Medical Center"
+    },
+    "whyUs": {
+      "eyebrow": "Our commitments",
+      "title": "Why choose the Estuaire Medical Center?",
+      "items": [
+        {
+          "title": "Ten years of existence",
+          "description": "An established medical center in Douala recognized for continuity and clinical seriousness."
+        },
+        {
+          "title": "Specialization in hepato-gastroenterology",
+          "description": "A practice focused on digestive, liver and pancreatic diseases."
+        },
+        {
+          "title": "Wide range of digestive investigations",
+          "description": "Comprehensive endoscopic, functional and abdominal imaging examinations."
+        },
+        {
+          "title": "On-site FibroScan",
+          "description": "Non-invasive, painless assessment of liver fibrosis and hepatic steatosis."
+        },
+        {
+          "title": "Personalized care",
+          "description": "Attentive support from initial consultation through post-examination follow-up."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Need a specialized consultation?",
+      "text": "Contact the Estuaire Medical Center to schedule your appointment.",
+      "button": "Contact us on WhatsApp"
+    },
+    "quickContact": {
+      "eyebrow": "Practical information",
+      "title": "Find and reach us",
+      "addressLabel": "Address",
+      "phoneLabel": "Phone & WhatsApp",
+      "hoursLabel": "Opening hours",
+      "paymentsLabel": "Accepted payment methods",
+      "openMaps": "Open in Google Maps",
+      "fullContact": "Go to Contact page"
+    }
+  },
+  "about": {
+    "eyebrow": "About the center",
+    "title": "Estuaire Medical Center",
+    "subtitle": "Ten years of commitment to digestive and liver health in Douala.",
+    "institutional": {
+      "title": "Institutional identity",
+      "p1": "The Estuaire Medical Center (Centre Hospitalier de l'Estuaire) is a specialized medical facility located at 689 Rue Joffre in Akwa, Douala, Cameroon.",
+      "p2": "Founded and directed by Dr Hubert Leundji, hepato-gastroenterologist, the center has supported patients for ten years in the prevention, diagnosis, investigation and management of digestive and liver diseases."
+    },
+    "mission": {
+      "title": "Our mission",
+      "description": "To provide every patient with specialized, accessible and rigorous care for digestive and liver conditions, combining attentive clinical evaluation with appropriate technical investigations."
+    },
+    "values": {
+      "title": "Our values",
+      "items": [
+        {
+          "title": "Clinical rigor",
+          "description": "A diagnostic approach grounded in careful clinical evaluation and targeted investigations."
+        },
+        {
+          "title": "Listening & clarity",
+          "description": "Clear explanations regarding conditions, procedures and preparation steps."
+        },
+        {
+          "title": "Prevention",
+          "description": "Strong focus on early screening of digestive and liver disorders."
+        },
+        {
+          "title": "Patient respect",
+          "description": "Attentive, confidential and compassionate reception in a calm medical environment."
+        }
+      ]
+    },
+    "positioning": {
+      "title": "Positioning and areas of care",
+      "description": "The center focuses on four complementary pillars to ensure continuity between specialized consultation and diagnostic procedures:",
+      "areas": [
+        "Clinical gastroenterology",
+        "Hepatology and hepatitis follow-up",
+        "Pancreatology",
+        "Diagnostic and therapeutic digestive endoscopy"
+      ]
+    }
+  },
+  "founder": {
+    "eyebrow": "Our founder",
+    "title": "Dr Hubert Leundji",
+    "roleLabel": "Role",
+    "specialtyLabel": "Specialty",
+    "experienceLabel": "Center history",
+    "experienceValue": "10 years of existence",
+    "locationLabel": "Location",
+    "intro": "Dr Hubert Leundji is the Founder and Director of the Estuaire Medical Center in Douala. A specialist in hepato-gastroenterology, he dedicates his practice to the prevention, investigation and management of diseases of the digestive tract, liver and pancreas.",
+    "approachTitle": "Medical approach",
+    "approachText": "At the Estuaire Medical Center, Dr Hubert Leundji fosters a doctor-patient relationship built on clarity, trust and diagnostic precision. Each consultation aims to understand the patient's clinical history, explain the purpose of any recommended investigations and establish an appropriate care plan.",
+    "ctaTitle": "Schedule a consultation",
+    "ctaText": "To arrange a hepato-gastroenterology consultation or specialized examination at the center, contact our team on WhatsApp."
+  },
+  "specialtiesPage": {
+    "eyebrow": "Specialties & Conditions",
+    "title": "Our Medical Specialties",
+    "subtitle": "Dedicated expertise in the prevention, diagnosis and management of digestive, liver and pancreatic conditions.",
+    "focusLabel": "Key areas",
+    "pathologiesTitle": "Conditions Managed",
+    "pathologiesSubtitle": "Main digestive, liver and inflammatory conditions evaluated and monitored at the center.",
+    "categories": {
+      "all": "All",
+      "digestive": "Digestive tract",
+      "hepatic": "Liver & biliary",
+      "inflammatory": "Inflammatory",
+      "preventive": "Screening & prevention"
+    }
+  },
+  "examinationsPage": {
+    "eyebrow": "Investigations & Procedures",
+    "title": "Our Specialized Examinations",
+    "subtitle": "Explore the 13 endoscopic, imaging and functional diagnostic procedures performed at the Estuaire Medical Center.",
+    "categories": {
+      "all": "All examinations",
+      "endoscopy": "Endoscopy",
+      "imaging": "Imaging & FibroScan",
+      "functional": "Functional tests",
+      "therapeutic": "Therapeutic procedures"
+    },
+    "sections": {
+      "definition": "Definition",
+      "objective": "Objective",
+      "indications": "General indications",
+      "procedure": "How it works",
+      "preparation": "Preparation",
+      "postExam": "After the examination"
+    },
+    "disclaimer": "The information presented on this page is strictly educational and does not replace a personalized medical consultation."
+  },
+  "advicePage": {
+    "eyebrow": "Prevention & Awareness",
+    "title": "Patient Health Advice",
+    "subtitle": "Educational medical information to help you understand digestive health, liver care and how to prepare for examinations.",
+    "allCategories": "All categories",
+    "keyPointsLabel": "Key takeaways",
+    "disclaimer": "This educational content is intended for general awareness and does not constitute personalized medical advice. If you have persistent symptoms, please consult a healthcare professional."
+  },
+  "contactPage": {
+    "eyebrow": "Contact & Directions",
+    "title": "Contact the Estuaire Medical Center",
+    "subtitle": "Practical information to visit us in Akwa (Douala) or schedule your appointment via WhatsApp.",
+    "whatsappCardTitle": "Appointment booking via WhatsApp",
+    "whatsappCardText": "Appointments are arranged exclusively via WhatsApp. Message us directly to check availability and prepare your visit.",
+    "phoneCardTitle": "Phone",
+    "addressCardTitle": "Center address",
+    "hoursCardTitle": "Opening hours",
+    "paymentsCardTitle": "Accepted payment methods",
+    "paymentsNote": "Payment on site or by transfer using the methods listed above.",
+    "mapTitle": "Location of Estuaire Medical Center in Akwa, Douala",
+    "openMaps": "Open in Google Maps"
+  },
+  "footer": {
+    "description": "Medical center specialized in hepato-gastroenterology and digestive endoscopy in Akwa, Douala, Cameroon.",
+    "navTitle": "Navigation",
+    "specialtiesTitle": "Specialties",
+    "contactTitle": "Contact details",
+    "socialTitle": "Follow us on social media",
+    "socialComingSoon": "Coming soon",
+    "copyright": "All rights reserved."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to Home"
+  },
+  "seo": {
+    "siteName": "Estuaire Medical Center",
+    "home": {
+      "title": "Estuaire Medical Center | Douala",
+      "description": "Estuaire Medical Center in Akwa, Douala. Specialized in hepato-gastroenterology, digestive endoscopy, gastroscopy, colonoscopy and FibroScan for 10 years."
+    },
+    "about": {
+      "title": "About Us | Estuaire Medical Center Douala",
+      "description": "Learn about the Estuaire Medical Center (Centre Hospitalier de l'Estuaire), 10 years of experience in digestive and liver care in Akwa, Douala."
+    },
+    "founder": {
+      "title": "Dr Hubert Leundji | Founder and Director — Estuaire Medical Center",
+      "description": "Meet Dr Hubert Leundji, Founder and Director of the Estuaire Medical Center, specialist in hepato-gastroenterology in Douala."
+    },
+    "specialties": {
+      "title": "Specialties & Conditions | Gastroenterologist & Hepatologist Douala",
+      "description": "Gastroenterology, hepatology, pancreatology and digestive endoscopy at the Estuaire Medical Center in Douala."
+    },
+    "examinations": {
+      "title": "Digestive Examinations | Gastroscopy, Colonoscopy, FibroScan in Douala",
+      "description": "Upper GI endoscopy, colonoscopy, abdominal ultrasound, FibroScan, capsule endoscopy and functional digestive tests at Estuaire Medical Center."
+    },
+    "advice": {
+      "title": "Patient Health Advice | Digestive & Liver Health — Douala",
+      "description": "Preventive health information, endoscopy preparation guidance and digestive and liver health awareness."
+    },
+    "contact": {
+      "title": "Contact & Appointments | Estuaire Medical Center Akwa Douala",
+      "description": "689 Rue Joffre, Akwa, Douala. Phone and WhatsApp: +237 679 79 70 66. Opening hours and payment methods."
+    }
+  }
+}

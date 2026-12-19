@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F7F4"/>
+  <rect x="40" y="36" width="720" height="378" rx="16" fill="#FFFFFF" stroke="#DCE5DC" stroke-width="2"/>
+  <!-- Sterile tray -->
+  <rect x="120" y="95" width="560" height="260" rx="22" fill="#EAF4E7" stroke="#CBD8CB" stroke-width="2"/>
+  <rect x="145" y="118" width="510" height="214" rx="14" fill="#FFFFFF" stroke="#DCE5DC" stroke-width="2"/>
+  <!-- Biopsy forceps shaft & jaws -->
+  <path d="M180 225 H420" stroke="#526052" stroke-width="7" stroke-linecap="round"/>
+  <path d="M420 225 L452 208 M420 225 L452 242" stroke="#287B18" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="456" cy="208" r="5" fill="#287B18"/>
+  <circle cx="456" cy="242" r="5" fill="#287B18"/>
+  <!-- Specimen collection vials -->
+  <g transform="translate(505, 150)">
+    <rect x="0" y="16" width="44" height="106" rx="8" fill="#F6F8F6" stroke="#9EB09E" stroke-width="2.5"/>
+    <rect x="-3" y="0" width="50" height="20" rx="5" fill="#287B18"/>
+    <rect x="6" y="72" width="32" height="42" rx="4" fill="#DCE5DC"/>
+    <circle cx="22" cy="96" r="6" fill="#C87E74"/>
+  </g>
+  <g transform="translate(572, 162)">
+    <rect x="0" y="16" width="44" height="94" rx="8" fill="#F6F8F6" stroke="#9EB09E" stroke-width="2.5"/>
+    <rect x="-3" y="0" width="50" height="20" rx="5" fill="#17520D"/>
+    <rect x="6" y="64" width="32" height="38" rx="4" fill="#DCE5DC"/>
+    <circle cx="22" cy="84" r="5" fill="#C87E74"/>
+  </g>
+</svg>

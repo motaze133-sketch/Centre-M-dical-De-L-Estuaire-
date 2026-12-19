@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F7F4"/>
+  <rect x="40" y="36" width="720" height="378" rx="16" fill="#FFFFFF" stroke="#DCE5DC" stroke-width="2"/>
+  <!-- Digestive lumen upper & lower walls with gentle narrowing -->
+  <path d="M100 135 H270 C335 135, 360 175, 400 175 C440 175, 465 135, 530 135 H700" stroke="#C78A81" stroke-width="14" stroke-linecap="round"/>
+  <path d="M100 315 H270 C335 315, 360 275, 400 275 C440 275, 465 315, 530 315 H700" stroke="#C78A81" stroke-width="14" stroke-linecap="round"/>
+  <!-- Guidewire -->
+  <line x1="120" y1="225" x2="680" y2="225" stroke="#526052" stroke-width="4" stroke-linecap="round"/>
+  <!-- Endoscopic dilation balloon -->
+  <rect x="275" y="182" width="250" height="86" rx="43" fill="#EAF4E7" stroke="#287B18" stroke-width="3"/>
+  <!-- Outward gentle expansion arrows -->
+  <path d="M400 202 V186 M392 194 L400 186 L408 194" stroke="#287B18" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M400 248 V264 M392 256 L400 264 L408 256" stroke="#287B18" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

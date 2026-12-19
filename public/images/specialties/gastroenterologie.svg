@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F7F4"/>
+  <rect x="40" y="36" width="720" height="378" rx="16" fill="#FFFFFF" stroke="#DCE5DC" stroke-width="2"/>
+  <!-- Soft anatomical digestive tract diagram -->
+  <g transform="translate(220, 56)">
+    <!-- Esophagus -->
+    <path d="M175 24 C175 55, 175 82, 172 108" stroke="#C87E74" stroke-width="18" stroke-linecap="round"/>
+    <path d="M175 24 C175 55, 175 82, 172 108" stroke="#E5A39A" stroke-width="10" stroke-linecap="round"/>
+    <!-- Stomach -->
+    <path d="M168 104 C135 110, 112 145, 125 186 C138 225, 195 232, 224 205 C246 184, 240 144, 212 128 C196 119, 185 112, 176 104 Z" fill="#E39B91" stroke="#B66B62" stroke-width="3"/>
+    <path d="M148 148 C142 168, 152 192, 178 198" stroke="#C97D74" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <!-- Duodenum & Small Intestine -->
+    <path d="M222 198 C252 204, 260 232, 232 246 C204 260, 145 244, 140 272 C135 298, 222 288, 220 314 C218 336, 155 326, 152 346" stroke="#D9A88F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M222 198 C252 204, 260 232, 232 246 C204 260, 145 244, 140 272 C135 298, 222 288, 220 314 C218 336, 155 326, 152 346" stroke="#ECC3AE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Colon frame -->
+    <path d="M114 338 L112 240 C112 216, 134 210, 152 212 M242 218 C262 218, 272 232, 272 252 L270 326 C270 344, 250 354, 226 354 L196 354" stroke="#B88776" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+  </g>
+  <!-- Clinical focus indicator -->
+  <circle cx="400" cy="225" r="145" stroke="#287B18" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.4"/>
+  <rect x="76" y="74" width="130" height="8" rx="4" fill="#EAF4E7"/>
+  <rect x="76" y="92" width="90" height="8" rx="4" fill="#DCE5DC"/>
+  <rect x="594" y="346" width="130" height="8" rx="4" fill="#EAF4E7"/>
+  <rect x="624" y="364" width="100" height="8" rx="4" fill="#DCE5DC"/>
+</svg>

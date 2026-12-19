@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F7F4"/>
+  <rect x="40" y="36" width="720" height="378" rx="16" fill="#FFFFFF" stroke="#DCE5DC" stroke-width="2"/>
+  <!-- Mucosal surface -->
+  <path d="M90 310 C220 295, 580 295, 710 310 L710 375 L90 375 Z" fill="#F0D4CE" stroke="#C78A81" stroke-width="2.5"/>
+  <!-- Small mucosal fold / vessel site -->
+  <path d="M365 300 C375 272, 385 262, 400 262 C415 262, 425 272, 435 300" fill="#DE9A90" stroke="#B66B62" stroke-width="2.5"/>
+  <!-- Endoscope catheter from upper left -->
+  <path d="M165 95 L350 218" stroke="#425045" stroke-width="18" stroke-linecap="round"/>
+  <path d="M350 218 L382 240" stroke="#287B18" stroke-width="6" stroke-linecap="round"/>
+  <!-- Hemostasis clip arms closing gently -->
+  <path d="M382 240 L376 286 C376 292, 382 295, 388 292 L400 268" stroke="#287B18" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M382 240 L418 268 C422 272, 420 280, 414 282 L400 268" stroke="#17520D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="400" cy="268" r="24" stroke="#287B18" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.5"/>
+</svg>

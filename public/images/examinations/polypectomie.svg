@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F7F4"/>
+  <rect x="40" y="36" width="720" height="378" rx="16" fill="#FFFFFF" stroke="#DCE5DC" stroke-width="2"/>
+  <!-- Intestinal mucosa wall -->
+  <path d="M90 315 C210 295, 590 295, 710 315 L710 375 L90 375 Z" fill="#F0D4CE" stroke="#C78A81" stroke-width="2.5"/>
+  <!-- Polyp stalk & head -->
+  <path d="M375 300 C378 265, 372 240, 355 215 C340 190, 352 152, 398 150 C444 148, 460 185, 444 214 C428 240, 422 265, 425 300 Z" fill="#DE9A90" stroke="#B66B62" stroke-width="3"/>
+  <!-- Endoscope tip & polypectomy wire snare -->
+  <path d="M130 135 L285 215" stroke="#425045" stroke-width="18" stroke-linecap="round"/>
+  <path d="M285 215 L340 245" stroke="#287B18" stroke-width="4" stroke-linecap="round"/>
+  <!-- Snare loop around polyp stalk -->
+  <ellipse cx="400" cy="252" rx="52" ry="16" stroke="#287B18" stroke-width="4" stroke-dasharray="10 4"/>
+  <circle cx="340" cy="245" r="5" fill="#17520D"/>
+</svg>

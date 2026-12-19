@@ -1,0 +1,302 @@
+{
+  "brand": {
+    "name": "Centre Médical de l'Estuaire",
+    "legalName": "Centre Hospitalier de l'Estuaire",
+    "tagline": "Hépato-gastro-entérologie et endoscopie digestive",
+    "location": "Akwa, Douala, Cameroun"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "specialties": "Spécialités",
+    "examinations": "Examens",
+    "founder": "Notre fondateur",
+    "advice": "Conseils",
+    "contact": "Contact",
+    "appointment": "Prendre rendez-vous",
+    "menuOpen": "Ouvrir le menu",
+    "menuClose": "Fermer le menu",
+    "skipToContent": "Aller au contenu principal"
+  },
+  "theme": {
+    "label": "Thème",
+    "light": "Mode clair",
+    "dark": "Mode sombre",
+    "switchToLight": "Passer en mode clair",
+    "switchToDark": "Passer en mode sombre"
+  },
+  "language": {
+    "label": "Langue",
+    "fr": "FR",
+    "en": "EN",
+    "switchToFr": "Passer en français",
+    "switchToEn": "Switch to English"
+  },
+  "whatsapp": {
+    "ctaHeader": "Rendez-vous",
+    "ctaPrimary": "Prendre rendez-vous",
+    "ctaContact": "Nous contacter sur WhatsApp",
+    "ctaExam": "Organiser cet examen sur WhatsApp",
+    "floatingLabel": "Prendre rendez-vous sur WhatsApp",
+    "note": "Les rendez-vous s'organisent exclusivement via WhatsApp afin de vous répondre rapidement."
+  },
+  "home": {
+    "hero": {
+      "badge": "10 ans d'expérience",
+      "title": "Votre santé digestive mérite une attention spécialisée.",
+      "subtitle": "Le Centre Médical de l'Estuaire vous accompagne dans la prévention, l'exploration et la prise en charge des maladies digestives et hépatiques.",
+      "primaryCta": "Prendre rendez-vous",
+      "secondaryCta": "Découvrir nos spécialités",
+      "trustAddress": "689 Rue Joffre, Akwa, Douala",
+      "trustHours": "Lun–Ven 08h00–17h00 · Sam 08h00–12h30"
+    },
+    "overview": {
+      "eyebrow": "Présentation",
+      "title": "Le Centre Médical de l'Estuaire",
+      "description": "Établissement médical spécialisé situé au cœur d'Akwa à Douala, le Centre Médical de l'Estuaire met dix années d'expérience au service du diagnostic, de la prévention et du suivi des pathologies digestives et hépatiques.",
+      "pillars": [
+        {
+          "title": "10 ans d'existence",
+          "description": "Une décennie d'engagement continu auprès des patients à Douala et au Cameroun."
+        },
+        {
+          "title": "Spécialisation digestive",
+          "description": "Une prise en charge dédiée exclusivement à l'hépato-gastro-entérologie et à l'endoscopie."
+        },
+        {
+          "title": "Accompagnement médical",
+          "description": "Une écoute attentive, des explications claires et un suivi personnalisé à chaque étape."
+        },
+        {
+          "title": "Explorations techniques",
+          "description": "Des examens diagnostiques et thérapeutiques ciblés incluant endoscopie, échographie et FibroScan."
+        }
+      ]
+    },
+    "specialties": {
+      "eyebrow": "Nos domaines d'expertise",
+      "title": "Spécialités médicales",
+      "subtitle": "Une prise en charge complète de l'appareil digestif, du foie, des voies biliaires et du pancréas.",
+      "learnMore": "En savoir plus",
+      "viewAll": "Voir toutes les spécialités et pathologies"
+    },
+    "examinations": {
+      "eyebrow": "Plateau technique",
+      "title": "Examens spécialisés",
+      "subtitle": "Des explorations diagnostiques et fonctionnelles réalisées avec rigueur et pédagogie.",
+      "viewAll": "Découvrir les 13 examens pratiqués",
+      "learnMore": "Détails de l'examen"
+    },
+    "founder": {
+      "eyebrow": "Direction médicale",
+      "title": "Une expertise médicale au service de votre santé digestive.",
+      "bio": "Fondateur et directeur du Centre Médical de l'Estuaire, le Dr Hubert Leundji exerce en hépato-gastro-entérologie. Il veille à offrir à chaque patient une démarche diagnostique rigoureuse, une information claire et un accompagnement médical respectueux.",
+      "cta": "Découvrir le parcours du fondateur",
+      "imageAlt": "Portrait du Dr Hubert Leundji, Fondateur et Directeur du Centre Médical de l'Estuaire"
+    },
+    "whyUs": {
+      "eyebrow": "Nos engagements",
+      "title": "Pourquoi choisir le Centre Médical de l'Estuaire ?",
+      "items": [
+        {
+          "title": "Dix années d'existence",
+          "description": "Un établissement reconnu à Douala pour sa continuité et son sérieux médical."
+        },
+        {
+          "title": "Spécialisation en hépato-gastro-entérologie",
+          "description": "Une pratique centrée sur les maladies digestives, hépatiques et pancréatiques."
+        },
+        {
+          "title": "Diversité des explorations digestives",
+          "description": "Un large éventail d'examens endoscopiques, fonctionnels et d'imagerie abdominale."
+        },
+        {
+          "title": "Présence d'un FibroScan",
+          "description": "Évaluation non invasive et indolore de la fibrose et de la stéatose hépatique."
+        },
+        {
+          "title": "Prise en charge personnalisée",
+          "description": "Un accompagnement attentif, de la première consultation jusqu'au suivi post-examen."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Besoin d'une consultation spécialisée ?",
+      "text": "Contactez le Centre Médical de l'Estuaire pour organiser votre rendez-vous.",
+      "button": "Nous contacter sur WhatsApp"
+    },
+    "quickContact": {
+      "eyebrow": "Informations pratiques",
+      "title": "Nous trouver et nous joindre",
+      "addressLabel": "Adresse",
+      "phoneLabel": "Téléphone & WhatsApp",
+      "hoursLabel": "Horaires d'ouverture",
+      "paymentsLabel": "Moyens de paiement acceptés",
+      "openMaps": "Ouvrir dans Google Maps",
+      "fullContact": "Accéder à la page Contact"
+    }
+  },
+  "about": {
+    "eyebrow": "À propos du centre",
+    "title": "Centre Médical de l'Estuaire",
+    "subtitle": "Dix années d'engagement au service de la santé digestive et hépatique à Douala.",
+    "institutional": {
+      "title": "Identité institutionnelle",
+      "p1": "Le Centre Médical de l'Estuaire (Centre Hospitalier de l'Estuaire) est un établissement médical spécialisé implanté au 689 Rue Joffre, dans le quartier d'Akwa à Douala, au Cameroun.",
+      "p2": "Fondé et dirigé par le Dr Hubert Leundji, hépato-gastro-entérologue, le centre accompagne les patients depuis dix ans dans la prévention, le diagnostic, l'exploration et le suivi des maladies de l'appareil digestif et du foie."
+    },
+    "mission": {
+      "title": "Notre mission",
+      "description": "Offrir à chaque patient une prise en charge spécialisée, accessible et rigoureuse des pathologies digestives et hépatiques, en associant écoute clinique et explorations techniques adaptées."
+    },
+    "values": {
+      "title": "Nos valeurs",
+      "items": [
+        {
+          "title": "Rigueur médicale",
+          "description": "Une démarche diagnostique fondée sur l'observation clinique et des explorations ciblées."
+        },
+        {
+          "title": "Écoute et pédagogie",
+          "description": "Des explications claires sur les pathologies, les examens et leur préparation."
+        },
+        {
+          "title": "Prévention",
+          "description": "Un accent particulier porté sur le dépistage précoce des affections digestives et hépatiques."
+        },
+        {
+          "title": "Respect du patient",
+          "description": "Un accueil attentif, confidentiel et humain au sein d'un cadre médical apaisant."
+        }
+      ]
+    },
+    "positioning": {
+      "title": "Positionnement et domaines d'intervention",
+      "description": "Le centre concentre son activité sur quatre piliers complémentaires afin de garantir une continuité entre la consultation spécialisée et la réalisation des examens :",
+      "areas": [
+        "Gastro-entérologie clinique",
+        "Hépatologie et suivi des hépatites",
+        "Pancréatologie",
+        "Endoscopie digestive diagnostique et thérapeutique"
+      ]
+    }
+  },
+  "founder": {
+    "eyebrow": "Notre fondateur",
+    "title": "Dr Hubert Leundji",
+    "roleLabel": "Fonction",
+    "specialtyLabel": "Spécialité",
+    "experienceLabel": "Ancienneté du centre",
+    "experienceValue": "10 ans d'existence",
+    "locationLabel": "Lieu d'exercice",
+    "intro": "Le Dr Hubert Leundji est le fondateur et directeur du Centre Médical de l'Estuaire à Douala. Spécialiste en hépato-gastro-entérologie, il consacre son activité à la prévention, à l'exploration et à la prise en charge des maladies du tube digestif, du foie et du pancréas.",
+    "approachTitle": "Approche médicale",
+    "approachText": "Au sein du Centre Médical de l'Estuaire, le Dr Hubert Leundji privilégie une relation médecin-patient fondée sur la clarté, la confiance et la précision diagnostique. Chaque consultation vise à comprendre l'histoire clinique du patient, à expliquer l'intérêt des éventuels examens complémentaires et à définir un suivi adapté.",
+    "ctaTitle": "Prendre rendez-vous en consultation",
+    "ctaText": "Pour organiser une consultation d'hépato-gastro-entérologie ou un examen spécialisé avec le centre, contactez notre accueil sur WhatsApp."
+  },
+  "specialtiesPage": {
+    "eyebrow": "Spécialités & Pathologies",
+    "title": "Nos spécialités médicales",
+    "subtitle": "Une expertise dédiée à la prévention, au diagnostic et à la prise en charge des affections digestives, hépatiques et pancréatiques.",
+    "focusLabel": "Domaines d'intervention",
+    "pathologiesTitle": "Pathologies prises en charge",
+    "pathologiesSubtitle": "Principales affections digestives, hépatiques et inflammatoires évaluées et suivies au centre.",
+    "categories": {
+      "all": "Toutes",
+      "digestive": "Tube digestif",
+      "hepatic": "Foie & voies biliaires",
+      "inflammatory": "Inflammatoires",
+      "preventive": "Dépistage & prévention"
+    }
+  },
+  "examinationsPage": {
+    "eyebrow": "Explorations & Actes",
+    "title": "Nos examens spécialisés",
+    "subtitle": "Découvrez les 13 examens et actes endoscopiques, d'imagerie et d'exploration fonctionnelle pratiqués au Centre Médical de l'Estuaire.",
+    "categories": {
+      "all": "Tous les examens",
+      "endoscopy": "Endoscopie",
+      "imaging": "Imagerie & FibroScan",
+      "functional": "Explorations fonctionnelles",
+      "therapeutic": "Actes thérapeutiques"
+    },
+    "sections": {
+      "definition": "Définition",
+      "objective": "Objectif",
+      "indications": "Indications générales",
+      "procedure": "Déroulement",
+      "preparation": "Préparation",
+      "postExam": "Consignes après examen"
+    },
+    "disclaimer": "Les informations présentées sur cette page sont strictement pédagogiques et ne remplacent pas une consultation médicale personnalisée."
+  },
+  "advicePage": {
+    "eyebrow": "Prévention & Sensibilisation",
+    "title": "Conseils aux patients",
+    "subtitle": "Informations médicales pédagogiques pour mieux comprendre la santé digestive, la santé du foie et la préparation à vos examens.",
+    "allCategories": "Toutes les catégories",
+    "keyPointsLabel": "Points essentiels",
+    "disclaimer": "Ces contenus informatifs sont destinés à la sensibilisation générale et ne constituent pas une recommandation médicale personnalisée. En cas de symptôme persistant, consultez un professionnel de santé."
+  },
+  "contactPage": {
+    "eyebrow": "Contact & Accès",
+    "title": "Contacter le Centre Médical de l'Estuaire",
+    "subtitle": "Toutes les informations pratiques pour vous rendre au centre à Akwa (Douala) ou organiser votre rendez-vous via WhatsApp.",
+    "whatsappCardTitle": "Prise de rendez-vous via WhatsApp",
+    "whatsappCardText": "Les rendez-vous sont organisés exclusivement via WhatsApp. Écrivez-nous directement pour connaître les disponibilités et préparer votre venue.",
+    "phoneCardTitle": "Téléphone",
+    "addressCardTitle": "Adresse du centre",
+    "hoursCardTitle": "Horaires d'ouverture",
+    "paymentsCardTitle": "Moyens de paiement acceptés",
+    "paymentsNote": "Règlement sur place ou par transfert selon les modalités ci-dessus.",
+    "mapTitle": "Localisation du Centre Médical de l'Estuaire à Akwa, Douala",
+    "openMaps": "Ouvrir dans Google Maps"
+  },
+  "footer": {
+    "description": "Établissement médical spécialisé en hépato-gastro-entérologie et endoscopie digestive à Akwa, Douala, Cameroun.",
+    "navTitle": "Navigation",
+    "specialtiesTitle": "Spécialités",
+    "contactTitle": "Coordonnées",
+    "socialTitle": "Retrouvez-nous sur les réseaux sociaux",
+    "socialComingSoon": "Bientôt disponible",
+    "copyright": "Tous droits réservés."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page introuvable",
+    "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil"
+  },
+  "seo": {
+    "siteName": "Centre Médical de l'Estuaire",
+    "home": {
+      "title": "Centre Médical de l'Estuaire | Douala",
+      "description": "Centre Médical de l'Estuaire à Akwa, Douala. Spécialisé en hépato-gastro-entérologie, endoscopie digestive, fibroscopie, coloscopie et FibroScan depuis 10 ans."
+    },
+    "about": {
+      "title": "À propos | Centre Médical de l'Estuaire Douala",
+      "description": "Découvrez le Centre Médical de l'Estuaire (Centre Hospitalier de l'Estuaire), 10 ans d'expérience en santé digestive et hépatique à Akwa, Douala."
+    },
+    "founder": {
+      "title": "Dr Hubert Leundji | Fondateur et Directeur — Centre Médical de l'Estuaire",
+      "description": "Présentation du Dr Hubert Leundji, fondateur et directeur du Centre Médical de l'Estuaire, spécialiste en hépato-gastro-entérologie à Douala."
+    },
+    "specialties": {
+      "title": "Spécialités et pathologies | Gastro-entérologue & Hépatologue Douala",
+      "description": "Gastro-entérologie, hépatologie, pancréatologie et endoscopie digestive au Centre Médical de l'Estuaire à Douala."
+    },
+    "examinations": {
+      "title": "Examens digestifs | Fibroscopie, Coloscopie, FibroScan à Douala",
+      "description": "Fibroscopie, coloscopie, échographie abdominale, FibroScan, capsule endoscopique et explorations digestives au Centre Médical de l'Estuaire."
+    },
+    "advice": {
+      "title": "Conseils aux patients | Santé digestive et hépatique — Douala",
+      "description": "Informations de prévention, préparation aux examens endoscopiques et sensibilisation à la santé digestive et hépatique."
+    },
+    "contact": {
+      "title": "Contact & Rendez-vous | Centre Médical de l'Estuaire Akwa Douala",
+      "description": "689 Rue Joffre, Akwa, Douala. Téléphone et WhatsApp : +237 679 79 70 66. Horaires et moyens de paiement du Centre Médical de l'Estuaire."
+    }
+  }
+}
